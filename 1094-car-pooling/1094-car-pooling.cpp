@@ -1,21 +1,19 @@
-// Line sweep technique:
 class Solution {
 public:
     bool carPooling(vector<vector<int>>& trips, int capacity) {
-        map<int,int> mp; // mp[time] = passengers picked / dropped
-        for(int i = 0; i < trips.size(); i++){
-            int passengers = trips[i][0], start = trips[i][1], end = trips[i][2];
-            // passengers picked at start
-            mp[start] += passengers;
-            // passengers dropped at 
-            mp[end] -= passengers;
+        int n = trips.size();
+        map<int,int> logs;
+        for(int i = 0; i < n; i++){
+            int passengers = trips[i][0];
+            int start = trips[i][1];
+            int end = trips[i][2];
+            logs[start] += passengers;
+            logs[end] -= passengers;
         }
-        int totPassengers = 0; // maximum passengers at any point of time
-        for(const auto& m: mp){
-            totPassengers += m.second;
-            if(totPassengers > capacity){
-                return false; // totPassengers exceeds total capacity
-            }
+        int tot = 0;
+        for(const auto& l: logs){
+            tot += l.second;
+            if(tot > capacity) return false;
         }
         return true;
     }
