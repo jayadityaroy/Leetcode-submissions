@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2731-movement-of-robots](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2731-movement-of-robots) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [1754-largest-merge-of-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1754-largest-merge-of-two-strings) |
+| [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
 ## String
 |  |
 | ------- |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2681-power-of-heroes](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2731-movement-of-robots) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
+| [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
 ## Stack
 |  |
 | ------- |
@@ -240,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0732-my-calendar-iii) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2448-minimum-cost-to-make-array-equal) |
+| [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
 ## Ordered Set
 |  |
 | ------- |
