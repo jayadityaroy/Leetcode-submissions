@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3355-zero-array-transformation-i) |
 | [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Stack
 |  |
 | ------- |
@@ -269,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
+## Divide and Conquer
+|  |
+| ------- |
+| [3655-xor-after-range-multiplication-queries-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 <!---LeetCode Topics End-->
