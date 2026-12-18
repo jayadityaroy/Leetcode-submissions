@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2731-movement-of-robots](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2731-movement-of-robots) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [3033-modify-the-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3033-modify-the-matrix) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3355-zero-array-transformation-i) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [2536-increment-submatrices-by-one](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2536-increment-submatrices-by-one) |
+| [3033-modify-the-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3033-modify-the-matrix) |
 ## Sliding Window
 |  |
 | ------- |
