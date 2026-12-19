@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
+| [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
 | [1053-previous-permutation-with-one-swap](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1053-previous-permutation-with-one-swap) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1109-corporate-flight-bookings) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0732-my-calendar-iii) |
+| [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
 ## Geometry
 |  |
 | ------- |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
+| [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
