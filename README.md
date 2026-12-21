@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
+| [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1053-previous-permutation-with-one-swap](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1053-previous-permutation-with-one-swap) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1109-corporate-flight-bookings) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
 | [1260-shift-2d-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
+| [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
 | [1329-sort-the-matrix-diagonally](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1329-sort-the-matrix-diagonally) |
 | [2536-increment-submatrices-by-one](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2536-increment-submatrices-by-one) |
