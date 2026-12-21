@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1854-maximum-population-year](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1854-maximum-population-year) |
+| [1861-rotating-the-box](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1861-rotating-the-box) |
 | [1943-describe-the-painting](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1943-describe-the-painting) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2171-removing-minimum-number-of-magic-beans) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [1754-largest-merge-of-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1754-largest-merge-of-two-strings) |
+| [1861-rotating-the-box](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1861-rotating-the-box) |
 | [3356-zero-array-transformation-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3356-zero-array-transformation-ii) |
 ## String
 |  |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
 | [1329-sort-the-matrix-diagonally](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1329-sort-the-matrix-diagonally) |
+| [1861-rotating-the-box](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1861-rotating-the-box) |
 | [2536-increment-submatrices-by-one](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2536-increment-submatrices-by-one) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3033-modify-the-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3033-modify-the-matrix) |
