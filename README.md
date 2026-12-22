@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0057-insert-interval) |
 | [0135-candy](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0135-candy) |
 | [0238-product-of-array-except-self](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0238-product-of-array-except-self) |
+| [0289-game-of-life](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0289-game-of-life) |
 | [0303-range-sum-query-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0289-game-of-life](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0289-game-of-life) |
 | [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
 | [1260-shift-2d-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0289-game-of-life](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0289-game-of-life) |
 | [0304-range-sum-query-2d-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1260-shift-2d-grid) |
