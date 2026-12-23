@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0057-insert-interval](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0057-insert-interval) |
 | [0135-candy](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0135-candy) |
+| [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0238-product-of-array-except-self) |
 | [0289-game-of-life](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0289-game-of-life) |
 | [0303-range-sum-query-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0303-range-sum-query-immutable) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
