@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
