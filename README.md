@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3033-modify-the-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3033-modify-the-matrix) |
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [2956-find-common-elements-between-two-arrays](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
 ## Greedy
 |  |
