@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
+| [3121-count-the-number-of-special-characters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3146-permutation-difference-between-two-strings) |
 ## Greedy
 |  |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [2800-shortest-string-that-contains-three-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2800-shortest-string-that-contains-three-strings) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
+| [3121-count-the-number-of-special-characters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3146-permutation-difference-between-two-strings) |
 ## Counting
 |  |
