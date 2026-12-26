@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2251-number-of-flowers-in-full-bloom](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2295-replace-elements-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2381-shifting-letters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2381-shifting-letters-ii) |
+| [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
 | [2420-find-all-good-indices](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2420-find-all-good-indices) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2536-increment-submatrices-by-one](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2536-increment-submatrices-by-one) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2251-number-of-flowers-in-full-bloom](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2295-replace-elements-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2295-replace-elements-in-an-array) |
 | [2325-decode-the-message](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2325-decode-the-message) |
+| [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1943-describe-the-painting](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1943-describe-the-painting) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2681-power-of-heroes](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2681-power-of-heroes) |
 | [2731-movement-of-robots](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2731-movement-of-robots) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2325-decode-the-message](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2325-decode-the-message) |
 | [2381-shifting-letters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2381-shifting-letters-ii) |
+| [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2663-lexicographically-smallest-beautiful-string) |
