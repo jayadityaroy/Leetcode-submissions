@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2956-find-common-elements-between-two-arrays](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3033-modify-the-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3033-modify-the-matrix) |
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3347-maximum-frequency-of-an-element-after-performing-operations-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3347-maximum-frequency-of-an-element-after-performing-operations-ii) |
 | [3355-zero-array-transformation-i](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3355-zero-array-transformation-i) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3146-permutation-difference-between-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3146-permutation-difference-between-two-strings) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Greedy
 |  |
 | ------- |
@@ -360,4 +362,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3655-xor-after-range-multiplication-queries-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
