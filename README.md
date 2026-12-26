@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
 | [0316-remove-duplicate-letters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [1276-number-of-burgers-with-no-waste-of-ingredients](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1276-number-of-burgers-with-no-waste-of-ingredients) |
