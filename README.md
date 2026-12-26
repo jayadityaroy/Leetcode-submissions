@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1512-number-of-good-pairs](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1512-number-of-good-pairs) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [1748-sum-of-unique-elements](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1748-sum-of-unique-elements) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1370-increasing-decreasing-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1370-increasing-decreasing-string) |
 | [1400-construct-k-palindrome-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1400-construct-k-palindrome-strings) |
 | [1512-number-of-good-pairs](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1512-number-of-good-pairs) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1748-sum-of-unique-elements](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1329-sort-the-matrix-diagonally) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1433-check-if-a-string-can-break-another-string) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1943-describe-the-painting](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1943-describe-the-painting) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2251-number-of-flowers-in-full-bloom) |
