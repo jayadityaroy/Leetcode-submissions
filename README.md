@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0575-distribute-candies](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0575-distribute-candies) |
 | [0731-my-calendar-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0731-my-calendar-ii) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0575-distribute-candies](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0575-distribute-candies) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
