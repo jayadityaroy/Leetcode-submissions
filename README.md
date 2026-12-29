@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2325-decode-the-message](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2325-decode-the-message) |
 | [2363-merge-similar-items](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2842-count-k-subsequences-of-a-string-with-maximum-beauty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2842-count-k-subsequences-of-a-string-with-maximum-beauty) |
 | [2848-points-that-intersect-with-cars](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2848-points-that-intersect-with-cars) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2325-decode-the-message](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2325-decode-the-message) |
 | [2381-shifting-letters-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2381-shifting-letters-ii) |
 | [2418-sort-the-people](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2418-sort-the-people) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2663-lexicographically-smallest-beautiful-string) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3071-minimum-operations-to-write-the-letter-y-on-a-grid](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/3071-minimum-operations-to-write-the-letter-y-on-a-grid) |
 ## Heap (Priority Queue)
