@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
+| [0859-buddy-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0859-buddy-strings) |
 | [1002-find-common-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1002-find-common-characters) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
+| [0859-buddy-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0859-buddy-strings) |
 | [0984-string-without-aaa-or-bbb](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0984-string-without-aaa-or-bbb) |
 | [1002-find-common-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1002-find-common-characters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
