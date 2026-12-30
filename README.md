@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
+| [0290-word-pattern](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0290-word-pattern) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
+| [0290-word-pattern](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
