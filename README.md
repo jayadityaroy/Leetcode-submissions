@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0057-insert-interval) |
 | [0135-candy](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0135-candy) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
+| [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0290-word-pattern) |
 | [0391-perfect-rectangle](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0391-perfect-rectangle) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0406-queue-reconstruction-by-height](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0406-queue-reconstruction-by-height) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
+| [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0290-word-pattern](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0423-reconstruct-original-digits-from-english) |
