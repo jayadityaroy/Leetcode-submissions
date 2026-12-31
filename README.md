@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0057-insert-interval](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0057-insert-interval) |
 | [0135-candy](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0135-candy) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0012-integer-to-roman) |
+| [0041-first-missing-positive](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0290-word-pattern) |
