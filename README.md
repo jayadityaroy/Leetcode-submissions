@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [0850-rectangle-area-ii](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0850-rectangle-area-ii) |
 | [0867-transpose-matrix](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0867-transpose-matrix) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1002-find-common-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1002-find-common-characters) |
 | [1053-previous-permutation-with-one-swap](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1053-previous-permutation-with-one-swap) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
 | [0859-buddy-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0859-buddy-strings) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1002-find-common-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1002-find-common-characters) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1207-unique-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0846-hand-of-straights](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0846-hand-of-straights) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1094-car-pooling](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1094-car-pooling) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1329-sort-the-matrix-diagonally](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1329-sort-the-matrix-diagonally) |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0763-partition-labels) |
 | [0767-reorganize-string](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0767-reorganize-string) |
 | [0859-buddy-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0859-buddy-strings) |
+| [0893-groups-of-special-equivalent-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [0984-string-without-aaa-or-bbb](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/0984-string-without-aaa-or-bbb) |
 | [1002-find-common-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1002-find-common-characters) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
