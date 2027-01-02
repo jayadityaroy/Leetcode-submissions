@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1943-describe-the-painting](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1943-describe-the-painting) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1754-largest-merge-of-two-strings](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1754-largest-merge-of-two-strings) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2325-decode-the-message](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2325-decode-the-message) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1748-sum-of-unique-elements) |
 | [1854-maximum-population-year](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1854-maximum-population-year) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/jayadityaroy/Leetcode-submissions/tree/master/2244-minimum-rounds-to-complete-all-tasks) |
